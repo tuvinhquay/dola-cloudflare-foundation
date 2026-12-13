@@ -1,0 +1,18 @@
+grok-workspace/
+grok-workspace.zip
+
+# Local secrets and deployment environment
+.env
+.env.*
+!.env.example
+
+# Local dependencies and generated Android build outputs
+node_modules/
+dist-capacitor/
+android/
+assets/
+
+# Cloudflare local development state and secrets
+.dev.vars
+.dev.vars.*
+.wrangler/
